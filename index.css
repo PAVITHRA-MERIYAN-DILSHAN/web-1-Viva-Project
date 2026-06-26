@@ -1,0 +1,158 @@
+.b1 {
+  background-color: #000000;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* General Body Styling */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 15px;
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* SVG Styling */
+svg {
+  position: relative;
+  width: 1400px;
+  max-width: 1500px;
+  height: 250px;
+}
+
+text {
+  fill: url(#imagePattern);
+  font-family: "Protest Guerrilla", sans-serif;
+  font-size: clamp(60px, 10vw, 160px);
+  letter-spacing: 5px;
+  stroke: rgb(130, 217, 252);
+  stroke-width: 3px;
+  stroke-dasharray: 500;
+  stroke-dashoffset: 500;
+  filter: url(#glowFilter);
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+.subtitle {
+  font-size: clamp(1.2rem, 2vw, 1.8rem);
+  color: #ffffff;
+  opacity: 0.9;
+  margin-top: 1rem;
+  font-weight: 300;
+  letter-spacing: 1px;
+  animation: fadeIn 1s ease-out;
+}
+
+/* CTA Buttons */
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.cta-button i {
+  font-size: 1.2rem;
+}
+
+.cta-button.register {
+  background: linear-gradient(45deg, #043665, #0e5143);
+  color: white;
+  box-shadow: 0 4px 15px rgba(3, 60, 125, 0.3);
+}
+
+.cta-button.login {
+  background: transparent;
+  color: white;
+  border: 2px solid #043665;
+}
+
+.cta-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(3, 60, 125, 0.4);
+}
+
+.cta-button.register:hover {
+  background: linear-gradient(45deg, #054d7a, #0f6b5a);
+}
+
+.cta-button.login:hover {
+  background: rgba(4, 54, 101, 0.1);
+}
+
+/* Animations */
+@keyframes glow {
+  from {
+    filter: url(#glowFilter) brightness(1);
+  }
+  to {
+    filter: url(#glowFilter) brightness(1.2);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 0.9;
+    transform: translateY(0);
+  }
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  svg {
+    width: 100%;
+  }
+
+  text {
+    font-size: 10vw;
+    stroke-width: 2px;
+  }
+
+  .cta-button {
+    font-size: 1rem;
+    padding: 10px 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  text {
+    font-size: 8vw;
+    stroke-width: 1.5px;
+  }
+
+  .cta-button {
+    font-size: 0.9rem;
+    padding: 8px 20px;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+}

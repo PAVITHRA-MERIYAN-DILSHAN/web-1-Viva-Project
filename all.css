@@ -1,0 +1,485 @@
+.main_body {
+  background-image: url("resources/background-body.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
+
+.logo {
+  background-image: url("resources/logo.svg");
+  height: 20px;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+@font-face {
+  font-family: "Quicksans";
+  src: url("fonts/Quicksand-Medium.ttf");
+}
+
+@font-face {
+  font-family: "Honey";
+  src: url("fonts/HoneyScript-Light.ttf");
+}
+
+* {
+  font-family: "Quicksans";
+  font-size: 14px;
+}
+
+.title01 {
+  font-family: "Honey";
+  font-size: 30px;
+  letter-spacing: 3px;
+}
+
+.background {
+  background-image: url("resources/background.svg");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.title02{
+  font-size: 25px;
+  font-weight: bold;
+}
+
+
+
+.cart-icon{
+  background-image: url("resources/carticon.svg");
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.poster-img-1{
+  height: 500px;
+  background-repeat: no-repeat;
+}
+
+.poster-caption{
+  margin-bottom: 200px;
+}
+
+.poster-caption-1{
+  margin-bottom: 70px;
+  margin-right: 280px;
+}
+
+.poster-title{
+  color: black;
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.poster-txt{
+  font-size: 20px;
+  color: gray;
+}
+
+.signout:hover{
+  cursor: pointer;
+}
+.signout:hover{
+  color: #f80814;
+ 
+}
+
+
+
+.pm{
+  height: 65px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.pm1{
+  background-image: url("resources/payment_method/visa_img.png");
+}
+
+.pm2{
+  background-image: url("resources/payment_method/mastercard_img.png");
+}
+
+.pm3{
+  background-image: url("resources/payment_method/american_express_img.png");
+}
+
+.pm4{
+  background-image: url("resources/payment_method/paypal_img.png");
+}
+
+
+.singleProduct{
+  padding-top: 65px;
+  padding-bottom: 145px;
+  padding: 20px;
+}
+
+.mainImg{
+  height: 640px;
+  background-image: url("resource/empty.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.product-qty{
+  width: 500px;
+  height: 45px;
+  padding: 10px;
+}
+
+.qty-buttons{
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: 30px;
+  border: solid 1px rgb(72,71,71);
+}
+
+.qty-inc,.qty-dec{
+  width: 100%;
+  height: 50%;
+  justify-content: flex-end;
+  cursor: pointer;
+}
+
+.qty-inc{
+  border-top-right-radius: 5px;
+}
+
+.qty-dec{
+  border-bottom-right-radius: 5px;
+}
+
+
+
+/*----*/
+.d1 {
+  background-color: #011929;
+  height: 100px;
+  text-align: center;
+  color: #ffffff;
+
+}
+
+body{
+  background-color: #ffffff;
+}
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #ffffff;
+}
+
+a,
+a:hover,
+a:focus,
+a:active {
+  text-decoration: none;
+  outline: none;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+header {
+  position: relative;
+  width: 100%;
+  background: #000000;
+  z-index: 99;
+
+}
+
+.header-top {
+  padding: 12px 0px 15px 0px;
+  background: #011929;
+}
+
+.left_info ul li {
+  display: inline-block;
+  margin-right: 30px;
+}
+
+.left_info a {
+  color: #fffefe;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.left_info i.fa {
+  font-size: 19px;
+  color: #fff;
+  padding-right: 10px;
+}
+
+.right_info p {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  margin: 0;
+}
+
+.left_info {
+  text-align: right;
+}
+
+
+
+.header-main {
+  padding: 21px 0;
+  
+}
+
+
+
+
+
+nav#cssmenu ul {
+  float: right;
+  margin-top: 13px;
+}
+
+.logo {
+  position: relative;
+  z-index: 123;
+  padding: 10px;
+  font: 18px verdana;
+  float: left;
+}
+
+.logo img {
+  max-width: 170px;
+}
+
+
+
+#cssmenu,
+#cssmenu ul,
+#cssmenu ul li,
+#cssmenu ul li a,
+#cssmenu #head-mobile {
+  border: 0;
+  list-style: none;
+  line-height: 1;
+  display: block;
+  position: relative;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box
+}
+
+
+
+
+#cssmenu>ul>li {
+  float: left
+}
+
+#cssmenu>ul>li>a {
+  padding: 9px 17px;
+  font-size: 16px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  color: #efefef;
+}
+
+
+
+#cssmenu>ul>li:hover,
+#cssmenu ul li.active:hover,
+#cssmenu ul li.active,
+#cssmenu ul li.has-sub.active:hover {
+  background: #3912ac !important;
+  border-radius: 20px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*--footer--*/
+
+ul {
+  margin: 0px;
+  padding: 0px;
+}
+
+.footer-section {
+  background: #000000;
+  position: relative;
+  margin-top: 100px;
+
+}
+
+.footer-cta {
+  border-bottom: 1px solid #373636;
+}
+
+
+
+.cta-text {
+  padding-left: 15px;
+  display: inline-block;
+}
+
+.cta-text h4 {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.cta-text span {
+  color: #757575;
+  font-size: 15px;
+}
+
+.footer-content {
+  position: relative;
+  z-index: 2;
+}
+
+.footer-pattern img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 330px;
+  background-size: cover;
+  background-position: 100% 100%;
+}
+
+.footer-logo {
+  margin-bottom: 30px;
+}
+
+.footer-logo img {
+  max-width: 200px;
+}
+
+.footer-text p {
+  margin-bottom: 14px;
+  font-size: 14px;
+  color: #7e7e7e;
+  line-height: 28px;
+}
+
+.footer-widget-heading h3 {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+
+.footer-widget ul li a:hover {
+  color: #7614ff;
+}
+
+.footer-widget ul li a {
+  color: #878787;
+  text-transform: capitalize;
+}
+
+.subscribe-form {
+  position: relative;
+  overflow: hidden;
+}
+
+.subscribe-form input {
+  width: 100%;
+  padding: 14px 28px;
+  background: #2E2E2E;
+  border: 1px solid #2E2E2E;
+  color: #ffffff;
+}
+
+.subscribe-form button {
+  position: absolute;
+  right: 0;
+  background: #fc0202;
+  padding: 13px 20px;
+  border: 1px solid #0903a9;
+  top: 0;
+}
+
+.subscribe-form button i {
+  color: #fff;
+  font-size: 22px;
+  transform: rotate(-6deg);
+}
+
+.copyright-area {
+  background: #202020;
+  padding: 25px 0;
+}
+
+.copyright-text p {
+  margin: 0;
+  font-size: 14px;
+  color: #fffcfc;
+}
+
+.copyright-text p a {
+  color: #ff5e14;
+}
+
+.footer-menu li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+.footer-menu li:hover a {
+  color: #ff5e14;
+}
+
+.footer-menu li a {
+  font-size: 14px;
+  color: #ffffff;
+}
+
+/*--footer--*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
